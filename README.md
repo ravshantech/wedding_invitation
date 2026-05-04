@@ -18,3 +18,4 @@ This project is fully static. You can easily deploy it by linking this repositor
 3. No build step is required!
 
 *Designed and developed for a beautiful, blessed beginning.*
+# wedding_invitation
