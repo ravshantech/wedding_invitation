@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bright & Muhibba — Wedding Invitation</title>
+  <meta name="description" content="You are cordially invited to the Nikah & Wedding Celebration of Bright and Muhibba. Join us as we begin our journey together in the name of Allah." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Dancing+Script:wght@600;700&family=Montserrat:wght@300;400;500;600&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 3D Envelope Reveal Overlay -->
+  <div id="envelope-overlay">
+    <div class="env-container">
+      <div class="env-back"></div>
+      <div class="env-flap env-flap-left"></div>
+      <div class="env-flap env-flap-right"></div>
+      <div class="env-flap env-flap-bottom"></div>
+      <div class="env-flap env-flap-top"></div>
+      <button class="env-seal" id="env-seal-btn">
+        <span class="env-seal-icon">💌</span>
+        <span class="env-seal-text" id="env-open-text">Open</span>
+      </button>
+    </div>
+  </div>
+  <!-- Language Switcher -->
+  <div class="lang-switcher">
+    <button id="btn-en" class="lang-btn" onclick="setLanguage('en')">EN</button>
+    <button id="btn-uz" class="lang-btn active" onclick="setLanguage('uz')">UZ</button>
+  </div>
+
+  <!-- Audio System -->
+  <audio id="bg-music" loop>
+    <source src="assets/Maher_Zain_For_the_Rest_of_My_Life.mp3" type="audio/mpeg">
+  </audio>
+  <button id="music-toggle" class="music-toggle" aria-label="Toggle Music">
+    <svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+  </button>
+
+  <!-- Particles Canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-bg-couple"></div>
+    <div class="bismillah-wrap">
+      <span class="bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</span>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tagline">In the Name of Allah, Most Gracious, Most Merciful</p>
+      <div class="names-container">
+        <div class="name-block reveal-left">
+          <span class="name-label">Bright</span>
+        </div>
+        <div class="ampersand-wrap">
+          <div class="crescent-star">
+            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M40 10 C22 10 8 24 8 42 C8 60 22 74 40 74 C50 74 59 69 65 61 C60 63 54 64 48 62 C33 57 24 42 28 27 C31 18 35 13 40 10Z" fill="url(#goldGrad)" />
+              <polygon points="52,8 54,14 61,14 55,18 58,24 52,20 46,24 49,18 43,14 50,14" fill="url(#goldGrad)" />
+              <defs>
+                <linearGradient id="goldGrad" x1="0" y1="0" x2="80" y2="80">
+                  <stop offset="0%" stop-color="#f5d06e"/>
+                  <stop offset="50%" stop-color="#c9952a"/>
+                  <stop offset="100%" stop-color="#f5d06e"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <span class="ampersand">&amp;</span>
+        </div>
+        <div class="name-block reveal-right">
+          <span class="name-label">Muhibba</span>
+        </div>
+      </div>
+      <p class="ceremony-title">Nikah &amp; Wedding Celebration</p>
+      <div class="divider-ornament">
+        <span class="line"></span>
+        <svg class="ornament-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="4" fill="#c9952a"/>
+          <circle cx="20" cy="20" r="8" stroke="#c9952a" stroke-width="0.8" fill="none"/>
+          <circle cx="20" cy="20" r="13" stroke="#c9952a" stroke-width="0.4" fill="none"/>
+          <line x1="20" y1="7" x2="20" y2="1" stroke="#c9952a" stroke-width="0.8"/>
+          <line x1="20" y1="33" x2="20" y2="39" stroke="#c9952a" stroke-width="0.8"/>
+          <line x1="7" y1="20" x2="1" y2="20" stroke="#c9952a" stroke-width="0.8"/>
+          <line x1="33" y1="20" x2="39" y2="20" stroke="#c9952a" stroke-width="0.8"/>
+        </svg>
+        <span class="line"></span>
+      </div>
+      <div class="date-badge">
+        <div class="date-item"><span class="date-num">Monday</span><span class="date-sub">a blessed day</span></div>
+        <div class="date-sep">|</div>
+        <div class="date-item"><span class="date-num">Aug 10</span><span class="date-sub">2026</span></div>
+        <div class="date-sep">|</div>
+        <div class="date-item"><span class="date-num">4:00 PM</span><span class="date-sub">onwards</span></div>
+      </div>
+      <a href="#rsvp" class="hero-cta">RSVP Now</a>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span id="scroll-text">Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- Countdown Section -->
+  <section class="countdown-section" id="countdown">
+    <div class="section-bg-decor left"></div>
+    <div class="section-bg-decor right"></div>
+    <div class="container">
+      <h2 class="section-title">Counting Down to <em>Our Day</em></h2>
+      <p class="section-sub">Every moment brings us closer to forever</p>
+      <div class="countdown-grid">
+        <div class="countdown-card"><span id="cd-days" class="cd-num">00</span><span class="cd-label">Days</span></div>
+        <div class="countdown-card"><span id="cd-hours" class="cd-num">00</span><span class="cd-label">Hours</span></div>
+        <div class="countdown-card"><span id="cd-mins" class="cd-num">00</span><span class="cd-label">Minutes</span></div>
+        <div class="countdown-card"><span id="cd-secs" class="cd-num">00</span><span class="cd-label">Seconds</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story Section -->
+  <section class="story-section" id="story">
+    <div class="story-bg-couple"></div>
+    <div class="container">
+      <h2 class="section-title">Our <em>Story</em></h2>
+      <p class="section-sub arabic-quote">"وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً" — And He placed between you affection and mercy. (Quran 30:21)</p>
+      <div class="timeline">
+        <div class="timeline-item tl-left">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-year">The Meeting</span>
+            <h3>Two Worlds Collide</h3>
+            <p>Under Allah's perfect plan, two souls were brought together. What began as a simple encounter blossomed into something neither could have imagined.</p>
+          </div>
+        </div>
+        <div class="timeline-item tl-right">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-year">The Journey</span>
+            <h3>Growing Together</h3>
+            <p>Through laughter, learning, and the guidance of faith, Bright and Muhibba discovered that their hearts were meant to walk the same path.</p>
+          </div>
+        </div>
+        <div class="timeline-item tl-left">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-year">The Proposal</span>
+            <h3>A Promise Made</h3>
+            <p>With the blessing of family and the grace of Allah ﷻ, Bright asked Muhibba to be his partner in this world and the next. She said yes.</p>
+          </div>
+        </div>
+        <div class="timeline-item tl-right">
+          <div class="tl-dot"></div>
+          <div class="tl-content">
+            <span class="tl-year">August 10, 2026</span>
+            <h3>Forever Begins</h3>
+            <p>The Nikah ceremony seals their covenant before Allah ﷻ. A new chapter, written with love, faith, and gratitude — begins today.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Event Details Section -->
+  <section class="events-section" id="events">
+    <div class="container">
+      <h2 class="section-title">Ceremony <em>Details</em></h2>
+      <p class="section-sub">We joyfully invite you to celebrate with us</p>
+      <div class="events-grid">
+        <div class="event-card">
+          <div class="event-icon">
+            <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" stroke="url(#g1)" stroke-width="1.5"/><path d="M20 30 Q30 15 40 30 Q30 45 20 30Z" fill="url(#g1)" opacity="0.6"/><circle cx="30" cy="30" r="5" fill="url(#g1)"/><defs><linearGradient id="g1" x1="0" y1="0" x2="60" y2="60"><stop stop-color="#f5d06e"/><stop offset="1" stop-color="#c9952a"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="event-name">Nikah Ceremony</h3>
+          <div class="event-detail"><strong>Date:</strong> Monday, August 10, 2026</div>
+          <div class="event-detail"><strong>Time:</strong> 2:00 PM — Nikah</div>
+          <div class="event-detail"><strong>Venue:</strong> Al-Noor Grand Mosque</div>
+          <div class="event-detail"><strong>Dress:</strong> Formal / Traditional</div>
+        </div>
+        <div class="event-card event-card--featured">
+          <div class="event-icon">
+            <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" stroke="url(#g2)" stroke-width="1.5"/><path d="M18 38 L30 15 L42 38 Z" stroke="url(#g2)" stroke-width="1.5" fill="none"/><circle cx="30" cy="30" r="5" fill="url(#g2)"/><defs><linearGradient id="g2" x1="0" y1="0" x2="60" y2="60"><stop stop-color="#f5d06e"/><stop offset="1" stop-color="#c9952a"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="event-name">Walimah Reception</h3>
+          <div class="event-detail"><strong>Date:</strong> Monday, August 10, 2026</div>
+          <div class="event-detail"><strong>Time:</strong> 5:00 PM — 10:00 PM</div>
+          <div class="event-detail"><strong>Venue:</strong> Royal Garden Banquet Hall</div>
+          <div class="event-detail"><strong>Dress:</strong> Semi-Formal / Smart Elegant</div>
+        </div>
+        <div class="event-card">
+          <div class="event-icon">
+            <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" stroke="url(#g3)" stroke-width="1.5"/><rect x="18" y="22" width="24" height="18" rx="2" stroke="url(#g3)" stroke-width="1.5" fill="none"/><path d="M22 22 L22 18 M38 22 L38 18" stroke="url(#g3)" stroke-width="1.5"/><defs><linearGradient id="g3" x1="0" y1="0" x2="60" y2="60"><stop stop-color="#f5d06e"/><stop offset="1" stop-color="#c9952a"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="event-name">Family Dinner</h3>
+          <div class="event-detail"><strong>Date:</strong> Tuesday, August 11, 2026</div>
+          <div class="event-detail"><strong>Time:</strong> 7:00 PM — 11:00 PM</div>
+          <div class="event-detail"><strong>Venue:</strong> Family Residence</div>
+          <div class="event-detail"><strong>Note:</strong> Families &amp; Close Friends</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery / Mood Section -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <h2 class="section-title">Moments &amp; <em>Memories</em></h2>
+      <p class="section-sub">Snapshots of our beautiful journey</p>
+      <div class="gallery-mosaic">
+        <div class="gallery-item gi-1"><div class="gallery-overlay"><span>Our Beginning</span></div></div>
+        <div class="gallery-item gi-2"><div class="gallery-overlay"><span>With Love</span></div></div>
+        <div class="gallery-item gi-3"><div class="gallery-overlay"><span>Family Blessing</span></div></div>
+        <div class="gallery-item gi-4"><div class="gallery-overlay"><span>Our Journey</span></div></div>
+        <div class="gallery-item gi-5"><div class="gallery-overlay"><span>Forever Yours</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dress Code Section -->
+  <section class="dresscode-section" id="dresscode">
+    <div class="container">
+      <h2 class="section-title">Dress <em>Code</em></h2>
+      <p class="section-sub">Dress beautifully as we celebrate this blessed occasion</p>
+      <div class="dresscode-grid">
+        <div class="dresscode-card dc-men">
+          <div class="dc-swatch-row">
+            <div class="dc-swatch" style="background:#1a2744"></div>
+            <div class="dc-swatch" style="background:#2d4a3e"></div>
+            <div class="dc-swatch" style="background:#c9952a"></div>
+            <div class="dc-swatch" style="background:#4a3728"></div>
+          </div>
+          <h3>For the Brothers</h3>
+          <p>Elegant sherwanis, thobes, or formal suits in navy, forest green, gold, or rich earth tones. Traditional Islamic attire is warmly encouraged.</p>
+          <span class="dc-tag">Modest &amp; Elegant</span>
+        </div>
+        <div class="dresscode-card dc-women">
+          <div class="dc-swatch-row">
+            <div class="dc-swatch" style="background:#8e4f7a"></div>
+            <div class="dc-swatch" style="background:#c9952a"></div>
+            <div class="dc-swatch" style="background:#e8c5b8"></div>
+            <div class="dc-swatch" style="background:#2d4a3e"></div>
+          </div>
+          <h3>For the Sisters</h3>
+          <p>Flowing abayas, elegant gowns with hijab, or formal modest attire in mauve, gold, blush, or emerald. Modesty is the jewel of the occasion.</p>
+          <span class="dc-tag">Modest &amp; Graceful</span>
+        </div>
+      </div>
+      <p class="dc-note">✦ Please note this is a halal event — no alcohol, mixed dancing, or music. Let's celebrate in the most blessed way. ✦</p>
+    </div>
+  </section>
+
+  <!-- RSVP Section -->
+  <section class="rsvp-section" id="rsvp">
+    <div class="rsvp-bg-glow"></div>
+    <div class="container">
+      <h2 class="section-title">Kindly <em>RSVP</em></h2>
+      <p class="section-sub">Please confirm your attendance by July 31, 2026</p>
+      <form class="rsvp-form" id="rsvpForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guest-name">Full Name</label>
+            <input type="text" id="guest-name" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="guest-phone">Phone / WhatsApp</label>
+            <input type="tel" id="guest-phone" placeholder="+1 (555) 000-0000" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guest-event">Attending</label>
+            <select id="guest-event">
+              <option value="">Select event(s)</option>
+              <option value="nikah">Nikah Ceremony</option>
+              <option value="walimah">Walimah Reception</option>
+              <option value="both">Both Events</option>
+              <option value="dinner">Family Dinner Only</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="guest-count">Number of Guests</label>
+            <input type="number" id="guest-count" placeholder="1" min="1" max="10" />
+          </div>
+        </div>
+        <div class="form-group full-width">
+          <label for="guest-message">Your Wishes &amp; Du'a</label>
+          <textarea id="guest-message" placeholder="Share your heartfelt du'a and wishes for the couple…" rows="4"></textarea>
+        </div>
+        <button type="submit" class="rsvp-btn">Send RSVP &amp; Wishes 💌</button>
+      </form>
+      <div class="rsvp-success" id="rsvpSuccess">
+        <div class="success-icon">🌙</div>
+        <h3>JazakAllahu Khayran!</h3>
+        <p>Your RSVP has been received. We are so excited to celebrate with you. May Allah bless your presence.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-ornament">
+      <svg viewBox="0 0 200 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0" y1="20" x2="70" y2="20" stroke="#c9952a" stroke-width="0.5" />
+        <circle cx="100" cy="20" r="8" stroke="#c9952a" stroke-width="0.8" fill="none"/>
+        <circle cx="100" cy="20" r="3" fill="#c9952a"/>
+        <path d="M86 20 Q93 10 100 20 Q107 30 114 20" stroke="#c9952a" stroke-width="0.8" fill="none"/>
+        <line x1="130" y1="20" x2="200" y2="20" stroke="#c9952a" stroke-width="0.5" />
+      </svg>
+    </div>
+    <p class="footer-names">Bright <span>&amp;</span> Muhibba</p>
+    <p class="footer-dua">"رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّـٰتِنَا قُرَّةَ أَعْيُنٍۢ"</p>
+    <p class="footer-dua-trans">"Our Lord, grant us from among our spouses and offspring comfort to our eyes." — Quran 25:74</p>
+    <p class="footer-copy">Crafted with love &amp; faith · August 10, 2026</p>
+  </footer>
+
+  <!-- Blessing Modal (long-press couple names) -->
+  <div class="blessing-modal" id="blessingModal" role="dialog" aria-modal="true">
+    <div class="blessing-inner">
+      <button class="blessing-close" id="blessingClose" aria-label="Close">✕</button>
+      <div class="blessing-icon">🤲</div>
+      <div class="blessing-arabic">بَارَكَ اللهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا</div>
+      <p class="blessing-en">May Allah bless you both and shower His blessings upon you</p>
+      <p class="blessing-uz">Alloh ikkovingizni ham muborak qilsin va sizlarga barakot yog'dirsin</p>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="#home" class="mob-nav-item active" id="nav-home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span id="nav-text-home">Home</span>
+    </a>
+    <a href="#story" class="mob-nav-item" id="nav-story">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <span id="nav-text-story">Story</span>
+    </a>
+    <a href="#events" class="mob-nav-item" id="nav-events">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      <span id="nav-text-events">Events</span>
+    </a>
+    <a href="#gallery" class="mob-nav-item" id="nav-gallery">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+      <span id="nav-text-gallery">Gallery</span>
+    </a>
+    <a href="#rsvp" class="mob-nav-item mob-nav-rsvp" id="nav-rsvp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      <span id="nav-text-rsvp">RSVP</span>
+    </a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
