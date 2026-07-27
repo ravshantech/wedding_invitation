@@ -5,9 +5,9 @@ const translations = {
     navHome: "Home", navStory: "Story", navEvents: "Events", navGallery: "Gallery", navRsvp: "RSVP",
     tagline: "In the Name of Allah, Most Gracious, Most Merciful",
     ceremony: "Nikah &amp; Wedding Celebration",
-    dateDay: "Monday", dateDaySub: "a blessed day",
-    dateMonth: "Aug 10", dateYear: "2026",
-    dateTime: "4:00 PM", dateTimeSub: "onwards",
+    dateDay: "Wednesday", dateDaySub: "a blessed day",
+    dateMonth: "Aug 26", dateYear: "2026",
+    dateTime: "2:00 PM", dateTimeSub: "onwards",
     heroBtn: "RSVP Now",
     scrollText: "Scroll to explore",
     cdTitle: "Counting Down to <em>Our Day</em>",
@@ -18,25 +18,25 @@ const translations = {
     tl1y: "The Meeting", tl1h: "Two Worlds Collide",
     tl1p: "Under Allah\u2019s perfect plan, two souls were brought together. What began as a simple encounter blossomed into something neither could have imagined.",
     tl2y: "The Journey", tl2h: "Growing Together",
-    tl2p: "Through laughter, learning, and the guidance of faith, Bright and Muhibba discovered that their hearts were meant to walk the same path.",
+    tl2p: "Through laughter, learning, and the guidance of faith, Ravshan and Xadichaoy discovered that their hearts were meant to walk the same path.",
     tl3y: "The Proposal", tl3h: "A Promise Made",
-    tl3p: "With the blessing of family and the grace of Allah \ufdfd, Bright asked Muhibba to be his partner in this world and the next. She said yes.",
-    tl4y: "August 10, 2026", tl4h: "Forever Begins",
+    tl3p: "With the blessing of family and the grace of Allah \ufdfd, Ravshan asked Xadichaoy to be his partner in this world and the next. She said yes.",
+    tl4y: "August 26, 2026", tl4h: "Forever Begins",
     tl4p: "The Nikah ceremony seals their covenant before Allah \ufdfd. A new chapter, written with love, faith, and gratitude \u2014 begins today.",
     evTitle: "Ceremony <em>Details</em>",
     evSub: "We joyfully invite you to celebrate with us",
     ev1name: "Nikah Ceremony",
-    ev1d: "<strong>Date:</strong> Monday, August 10, 2026",
+    ev1d: "<strong>Date:</strong> Wednesday, August 26, 2026",
     ev1t: "<strong>Time:</strong> 2:00 PM &mdash; Nikah",
-    ev1v: "<strong>Venue:</strong> Al-Noor Grand Mosque",
+    ev1v: "<strong>Venue:</strong> Uzun Jome Mosque",
     ev1dr: "<strong>Dress:</strong> Formal / Traditional",
     ev2name: "Walimah Reception",
-    ev2d: "<strong>Date:</strong> Monday, August 10, 2026",
+    ev2d: "<strong>Date:</strong> Wednesday, August 26, 2026",
     ev2t: "<strong>Time:</strong> 5:00 PM &mdash; 10:00 PM",
-    ev2v: "<strong>Venue:</strong> Royal Garden Banquet Hall",
+    ev2v: "<strong>Venue:</strong> Nabi Ota Restaurant (Pochvon makhalla)",
     ev2dr: "<strong>Dress:</strong> Semi-Formal / Smart Elegant",
     ev3name: "Family Dinner",
-    ev3d: "<strong>Date:</strong> Tuesday, August 11, 2026",
+    ev3d: "<strong>Date:</strong> Thursday, August 27, 2026",
     ev3t: "<strong>Time:</strong> 7:00 PM &mdash; 11:00 PM",
     ev3v: "<strong>Venue:</strong> Family Residence",
     ev3n: "<strong>Note:</strong> Families &amp; Close Friends",
@@ -61,17 +61,17 @@ const translations = {
     sucTitle: "JazakAllahu Khayran!",
     sucText: "Your RSVP has been received. We are so excited to celebrate with you. May Allah bless your presence.",
     ftDuaTr: "\u201COur Lord, grant us from among our spouses and offspring comfort to our eyes.\u201D &mdash; Quran 25:74",
-    ftCopy: "Crafted with love &amp; faith &middot; August 10, 2026",
-    docTitle: "Bright & Muhibba \u2014 Wedding Invitation",
+    ftCopy: "Crafted with love &amp; faith &middot; August 26, 2026",
+    docTitle: "Ravshan & Xadichaoy \u2014 Wedding Invitation",
   },
   uz: {
     envInv: "Taklif Etamiz", envOpen: "Ochish",
     navHome: "Asosiy", navStory: "Hikoya", navEvents: "Tadbirlar", navGallery: "Galereya", navRsvp: "RSVP",
     tagline: "Mehribon va Rahmli Alloh nomi bilan",
     ceremony: "Nikoh va To\u2018y Marosimi",
-    dateDay: "Dushanba", dateDaySub: "muborak kun",
-    dateMonth: "10-Avg", dateYear: "2026",
-    dateTime: "16:00", dateTimeSub: "dan boshlab",
+    dateDay: "Chorshanba", dateDaySub: "muborak kun",
+    dateMonth: "26-Avg", dateYear: "2026",
+    dateTime: "14:00", dateTimeSub: "dan boshlab",
     heroBtn: "Tasdiqlash",
     scrollText: "Pastga Tushish",
     cdTitle: "Bayram <em>Kunimizgacha</em>",
@@ -82,25 +82,25 @@ const translations = {
     tl1y: "Tanishuv", tl1h: "Ikki Dunyo Uchrashdi",
     tl1p: "Allohning mukammal rejasi bilan ikki ruh bir-biriga uchrashtirilib qo\u2018yildi. Oddiy bir uchrashuvdan boshlangan bu sarguzasht ikkalasi ham tasavvur qila olmagan narsaga aylandi.",
     tl2y: "Birga Yo\u2018l", tl2h: "Birgalikda O\u2018sish",
-    tl2p: "Kulgu, o\u2018rganish va imonning yo\u2018l-yo\u2018rig\u2018i orqali Bright va Muhibba ularning qalblari bir yo\u2018lda yurishga yaratilganini angladi.",
+    tl2p: "Kulgu, o\u2018rganish va imonning yo\u2018l-yo\u2018rig\u2018i orqali Ravshan va Xadichaoy ularning qalblari bir yo\u2018lda yurishga yaratilganini angladi.",
     tl3y: "Nikoh Taklifi", tl3h: "Berilgan Va\u2018da",
-    tl3p: "Oila baraka-duo\u2018si va Alloh \ufdfd marhamati bilan Bright Muhibbaga bu dunyoda ham, oxiratda ham yo\u2018ldosh bo\u2018lishni so\u2018radi. U ha dedi.",
-    tl4y: "10-Avgust, 2026", tl4h: "Abadiyat Boshlanadi",
+    tl3p: "Oila baraka-duo\u2018si va Alloh \ufdfd marhamati bilan Ravshan Xadichaoyga bu dunyoda ham, oxiratda ham yo\u2018ldosh bo\u2018lishni so\u2018radi. U ha dedi.",
+    tl4y: "26-Avgust, 2026", tl4h: "Abadiyat Boshlanadi",
     tl4p: "Nikoh marosimi ularning ahdini Alloh \ufdfd huzurida mustahkamlaydi. Muhabbat, imon va shukr bilan yozilgan yangi bob \u2014 bugun boshlanadi.",
     evTitle: "Marosim <em>Tafsilotlari</em>",
     evSub: "Sizni quvonch bilan taklif etamiz!",
     ev1name: "Nikoh Marosimi",
-    ev1d: "<strong>Sana:</strong> Dushanba, 10-Avgust 2026",
+    ev1d: "<strong>Sana:</strong> Chorshanba, 26-Avgust 2026",
     ev1t: "<strong>Vaqt:</strong> 14:00 \u2014 Nikoh",
-    ev1v: "<strong>Joy:</strong> Al-Nur Jome Masjidi",
+    ev1v: "<strong>Joy:</strong> Uzun Jome Masjidi",
     ev1dr: "<strong>Kiyim:</strong> Rasmiy / Milliy",
     ev2name: "Valima Ziyofati",
-    ev2d: "<strong>Sana:</strong> Dushanba, 10-Avgust 2026",
+    ev2d: "<strong>Sana:</strong> Chorshanba, 26-Avgust 2026",
     ev2t: "<strong>Vaqt:</strong> 17:00 \u2014 22:00",
-    ev2v: "<strong>Joy:</strong> Royal Garden Banket Zali",
+    ev2v: "<strong>Joy:</strong> Nabi Ota Restorani (Pochvon mahallasi)",
     ev2dr: "<strong>Kiyim:</strong> Yarim rasmiy / Nafis",
     ev3name: "Oilaviy Kechki Ovqat",
-    ev3d: "<strong>Sana:</strong> Seshanba, 11-Avgust 2026",
+    ev3d: "<strong>Sana:</strong> Payshanba, 27-Avgust 2026",
     ev3t: "<strong>Vaqt:</strong> 19:00 \u2014 23:00",
     ev3v: "<strong>Joy:</strong> Oilaviy Uy",
     ev3n: "<strong>Eslatma:</strong> Oila va Yaqin Do\u2018stlar",
@@ -125,8 +125,8 @@ const translations = {
     sucTitle: "JazakAllahu Khayran!",
     sucText: "RSVP qabul qilindi. Siz bilan birga nishonlashdan juda xursandmiz. Alloh sizni muborak qilsin.",
     ftDuaTr: "\u201CEy Rabbimiz, bizga juftlarimiz va zurriyotlarimizdan ko\u2018zlarimizning quvonchi bo\u2018ladigan farzandlar ato et.\u201D \u2014 Qur\u2018on 25:74",
-    ftCopy: "Muhabbat va imon bilan yaratildi &middot; 10-Avgust, 2026",
-    docTitle: "Bright va Muhibba \u2014 To\u2018y Taklifi",
+    ftCopy: "Muhabbat va imon bilan yaratildi &middot; 26-Avgust, 2026",
+    docTitle: "Ravshan va Xadichaoy \u2014 To\u2018y Taklifi",
   }
 };
 
@@ -197,13 +197,7 @@ function setLanguage(lang) {
   const ev3d = ev[2].querySelectorAll('.event-detail');
   ev3d[0].innerHTML = t.ev3d; ev3d[1].innerHTML = t.ev3t; ev3d[2].innerHTML = t.ev3v; ev3d[3].innerHTML = t.ev3n;
 
-  // Gallery
-  q('#gallery .section-title').innerHTML = t.galTitle;
-  q('#gallery .section-sub').textContent = t.galSub;
-  const gi = qa('.gallery-overlay span');
-  gi[0].textContent = t.gi1; gi[1].textContent = t.gi2; gi[2].textContent = t.gi3;
-  gi[3].textContent = t.gi4; gi[4].textContent = t.gi5;
-
+  // Wishes Wall — titles updated via window.setLanguage patch in wishes section
   // Dress Code
   q('#dresscode .section-title').innerHTML = t.dcTitle;
   q('#dresscode .section-sub').textContent = t.dcSub;
@@ -249,7 +243,7 @@ function setLanguage(lang) {
   const ne = document.getElementById('nav-text-events');
   const ng = document.getElementById('nav-text-gallery');
   const nr = document.getElementById('nav-text-rsvp');
-  
+
   if (nh) nh.textContent = t.navHome;
   if (ns) ns.textContent = t.navStory;
   if (ne) ne.textContent = t.navEvents;
@@ -319,7 +313,7 @@ animateParticles();
 
 
 // ── Countdown Timer ──────────────────────────────────────────────
-const weddingDate = new Date('2026-08-10T16:00:00');
+const weddingDate = new Date('2026-08-26T14:00:00');
 
 function updateCountdown() {
   const now = new Date();
@@ -346,7 +340,7 @@ setInterval(updateCountdown, 1000);
 
 // ── Scroll Reveal ────────────────────────────────────────────────
 const revealEls = document.querySelectorAll(
-  '.event-card, .timeline-item, .countdown-card, .dresscode-card, .gallery-item, .rsvp-form, .tl-content'
+  '.event-card, .timeline-item, .countdown-card, .dresscode-card, .rsvp-form, .tl-content'
 );
 revealEls.forEach(el => el.classList.add('reveal'));
 
@@ -465,71 +459,271 @@ addTilt('.event-card', 10);
 addTilt('.countdown-card', 8);
 addTilt('.dresscode-card', 8);
 
-// ── 5. Gallery Lightbox ──────────────────────────────────────────
-const galleryMeta = [
+// ── 5. Wishes Wall ───────────────────────────────────────────────
+
+/* ── Pre-seeded family blessings ── */
+const SEED_WISHES = [
   {
-    icon: '🌿', en: 'Our Beginning', uz: 'Boshlanish',
-    desc: {
-      en: 'Where every love story starts — a chance meeting that changed everything forever.',
-      uz: 'Har bir sevgi hikoyasi boshlanadigan joy — hamma narsani o\'zgartirgan tasodifiy uchrashuv.'
-    }
+    name: 'Madina xola',
+    relation: { en: "Groom's Mother", uz: "Kuyovning onasi" },
+    text: {
+      en: 'My dearest Ravshan, watching you grow into this magnificent man has been the greatest honour of my life. And Xadichaoy, from the moment I met you I felt Allah ﷻ had chosen someone truly precious for my son. May He fill your home with unwavering faith, endless laughter, and the sweetest love that deepens with every sunrise. You are in every du\'a I make — always.',
+      uz: 'Aziz o\'g\'lim Ravshan, sening bu ulug\'vor insonga aylanishingni kuzatish hayotimning eng buyuk sharafidir. Xadichaoy, seni birinchi ko\'rganimda Alloh ﷻ o\'g\'lim uchun chinakam qadrli jufti halol bo\'lishingni his qildim. Alloh uyingizni to\'liq imon, cheksiz baxt va go\'zal muhabbat bilan to\'ldirsin. Sizni haqqingizga doimo duodaman.'
+    },
+    emoji: '🤍',
+    time: 'Aug 20, 2026',
   },
   {
-    icon: '💛', en: 'With Love', uz: 'Muhabbat Bilan',
-    desc: {
-      en: 'Love is patient, love is kind. Theirs was written in the stars by Allah ﷻ.',
-      uz: 'Muhabbat sabr-toqatlidir, mehr-shafqatlidir. Ularniki Alloh ﷻ tomonidan yulduzlarda yozilgan.'
-    }
+    name: 'Shukrulloh',
+    relation: { en: "Groom's Brother", uz: "Kuyovning akasi" },
+    text: {
+      en: 'Little bro, I\'ve watched you navigate life with quiet strength and grace — and I couldn\'t be more proud to stand beside you today. Xadichaoy, welcome to our wonderful family. You bring out the very best in him, and that\'s all a brother could ever ask for. May Allah ﷻ bless this union with barakah that echoes through generations. To forever, brother.',
+      uz: 'Ukaginam, sen hayotni viqor va halimlik bilan bosib o\'tishingni ko\'rib keldim — va bugun yoningda turishdan faxrlanmoqdaman. Xadichaoy, bizning ajoyib oilamizga xush kelibsiz. Alloh ﷻ bu nikohni avlodlarga yang\'raydigan baraka bilan siylasın. Abadiyatga, uka.'
+    },
+    emoji: '🎉',
+    time: 'Aug 21, 2026',
   },
   {
-    icon: '🤲', en: 'Family Blessing', uz: 'Oila Duo\'si',
-    desc: {
-      en: 'Blessed by families on both sides, this union carries generations of love and faith.',
-      uz: 'Har ikki tomondan oila duosi bilan muborak qilingan bu birlik avlodlar muhabbatini o\'z ichiga oladi.'
-    }
+    name: 'Mushtariy',
+    relation: { en: "Groom's Niece", uz: "Kuyovning jiyani" },
+    text: {
+      en: 'Uncle Ravshan, you are the coolest uncle in the whole world!! And Xadichaoy xola, you are SO beautiful and so kind 🌸 I am SO happy you are joining our family! Inshallah I will dance at your walimah and make everyone smile. I love you both SO much! 💛⭐',
+      uz: 'Ravshan amaki, siz dunyodagi eng zo\'r amakisiz!! Xadichaoy xola esa, siz JUDA chiroylisiz va mehribonsiz 🌸 Siz oilamizga qo\'shilayotganingizdan JUDA xursandman! Inshallah valimangizda raqsga tushib hammani kuldiraman. Sizlarni JUDA yaxshi ko\'raman! 💛⭐'
+    },
+    emoji: '🌸',
+    time: 'Aug 22, 2026',
   },
   {
-    icon: '🌙', en: 'Our Journey', uz: 'Bizning Yo\'limiz',
-    desc: {
-      en: 'Every step of the way, hand in hand — guided by faith and deep trust in Allah ﷻ.',
-      uz: 'Har qadamda, qo\'lma-qo\'l — Alloh ﷻ ga imon va chuqur ishonch bilan.'
-    }
+    name: 'Rahima',
+    relation: { en: "Groom's Aunt", uz: "Kuyovning xolasi" },
+    text: {
+      en: 'SubhanAllah, what a blessed day this is. Ravshan, we have watched you since you were a child running through this family with your big heart — and today that heart has found its home. Xadichaoy, may you be the light that guides him and the peace he returns to every evening. May Allah ﷻ grant you righteous children, a home full of mercy, and a bond that only grows stronger until Jannah. Ameen.',
+      uz: 'SubhanAllah, qanday muborak kun. Ravshan, seni bolaligingdan keng qalbing bilan oila ichida yugurib yurganingni ko\'rib keldik — va bugun o\'sha qalb o\'z uyini topdi. Xadichaoy, sen uni kunduzi yorituvchi nuri va kechasi sakinati bo\'lgaysan. Alloh ﷻ sizlarga solih farzandlar, rahmatga to\'la uy va jannatga yetaklab boruvchi muhabbat nasib etsin. Omin 🤲.'
+    },
+    emoji: '🌹',
+    time: 'Aug 22, 2026',
   },
   {
-    icon: '⭐', en: 'Forever Yours', uz: 'Abadiy Seniki',
-    desc: {
-      en: '"And of His signs is that He created for you mates from yourselves." — Quran 30:21',
-      uz: '"Va U ning belgilaridan biri — U sizlar uchun o\'zlaringizdan juftlar yaratdi." — Qur\'on 30:21'
-    }
+    name: 'Mohigul',
+    relation: { en: "Bride's Aunt", uz: "Kelinning xolasi" },
+    text: {
+      en: 'My Xadichaoy jaan, from the day you were born you carried a light that warmed every room you entered. Ravshan, you are receiving not just a wife but a treasure this family has cherished and prayed over for years. Guard her heart with gentleness, honour her with patience, and together walk the sirat that leads to Allah ﷻ. This aunt\'s du\'a is always with you — may your love be a garden that never stops blooming. ',
+      uz: 'Xadichaoyim jonim, tug\'ilgan kuningdan boshlab kirib kelgan har xonani isituvchi nur olib yurding. Ravshan, sen nafaqat soliha rafiqani, balki bu oilani yillar davomida ardoqlab, duo qiladigan xazinani olayapsiz. Uning qalbini muloyimlik bilan asra, sabr bilan izzatlа, va birgalikda Alloh ﷻ ga eltuvchi sirotdan yuring. Xolaning duosi har doim siz bilan — muhabbatingiz hech gullashni to\'xtamaydigan bog\'cha bo\'lsin. '
+    },
+    emoji: '🪷',
+    time: 'Aug 23, 2026',
   },
 ];
 
-const lightbox = document.createElement('div');
-lightbox.className = 'lightbox';
-lightbox.id = 'galleryLightbox';
-lightbox.innerHTML = `
-  <div class="lightbox-inner">
-    <button class="lightbox-close" id="lbClose">✕</button>
-    <div class="lightbox-icon" id="lbIcon"></div>
-    <div class="lightbox-title" id="lbTitle"></div>
-    <p class="lightbox-sub" id="lbDesc"></p>
-    <p class="lightbox-close-hint">Press Esc or click outside to close</p>
+/* ── Expand modal (singleton) ── */
+const wishExpand = document.createElement('div');
+wishExpand.className = 'wish-expand';
+wishExpand.id = 'wishExpand';
+wishExpand.innerHTML = `
+  <div class="wish-expand-inner">
+    <button class="wish-expand-close" id="weClose">✕</button>
+    <span class="wish-expand-quote">\u201C</span>
+    <div class="wish-expand-avatar" id="weAvatar"></div>
+    <div class="wish-expand-name" id="weName"></div>
+    <div class="wish-expand-relation" id="weRelation"></div>
+    <p class="wish-expand-text" id="weText"></p>
+    <div class="wish-expand-emoji" id="weEmoji"></div>
+    <p class="wish-expand-close-hint">Press Esc or click outside to close</p>
   </div>`;
-document.body.appendChild(lightbox);
+document.body.appendChild(wishExpand);
 
-document.querySelectorAll('.gallery-item').forEach((item, i) => {
-  item.style.cursor = 'pointer';
-  item.addEventListener('click', () => {
-    const m = galleryMeta[i];
-    document.getElementById('lbIcon').textContent = m.icon;
-    document.getElementById('lbTitle').textContent = m[currentLang] || m.en;
-    document.getElementById('lbDesc').textContent = (m.desc[currentLang] || m.desc.en);
-    lightbox.classList.add('open');
+document.getElementById('weClose').addEventListener('click', () => wishExpand.classList.remove('open'));
+wishExpand.addEventListener('click', e => { if (e.target === wishExpand) wishExpand.classList.remove('open'); });
+
+/* ── Build and render a single wish card ── */
+function buildWishCard(wish, animDelay = 0) {
+  const card = document.createElement('div');
+  card.className = 'wish-card reveal';
+  card.style.animationDelay = animDelay + 'ms';
+
+  const initials = wish.name.trim().split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+  const relation = typeof wish.relation === 'object'
+    ? (wish.relation[currentLang] || wish.relation.en)
+    : wish.relation;
+  const text = typeof wish.text === 'object'
+    ? (wish.text[currentLang] || wish.text.en)
+    : wish.text;
+
+  card.innerHTML = `
+    <span class="wish-quote-mark">\u201C</span>
+    <div class="wish-card-top">
+      <div class="wish-avatar">${initials}</div>
+      <div class="wish-meta">
+        <span class="wish-name">${wish.name}</span>
+        <span class="wish-relation">${relation}</span>
+      </div>
+    </div>
+    <p class="wish-text">${text}</p>
+    <div class="wish-footer">
+      <span class="wish-emoji">${wish.emoji}</span>
+      <span class="wish-time">${wish.time}</span>
+    </div>`;
+
+  /* Mouse-tracking glow */
+  card.addEventListener('mousemove', e => {
+    const r = card.getBoundingClientRect();
+    card.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
+    card.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
   });
+
+  /* Click → expand modal */
+  card.addEventListener('click', () => {
+    const rel = typeof wish.relation === 'object'
+      ? (wish.relation[currentLang] || wish.relation.en) : wish.relation;
+    const txt = typeof wish.text === 'object'
+      ? (wish.text[currentLang] || wish.text.en) : wish.text;
+    document.getElementById('weAvatar').textContent = initials;
+    document.getElementById('weName').textContent = wish.name;
+    document.getElementById('weRelation').textContent = rel;
+    document.getElementById('weText').textContent = txt;
+    document.getElementById('weEmoji').textContent = wish.emoji;
+    wishExpand.classList.add('open');
+    if (navigator.vibrate) navigator.vibrate(20);
+  });
+
+  return card;
+}
+
+/* ── Load wishes from localStorage + seed ── */
+function loadUserWishes() {
+  try { return JSON.parse(localStorage.getItem('wedding-wishes') || '[]'); }
+  catch { return []; }
+}
+
+function saveUserWishes(wishes) {
+  localStorage.setItem('wedding-wishes', JSON.stringify(wishes));
+}
+
+/* ── Render all wishes into the grid ── */
+function renderWishes() {
+  const grid = document.getElementById('wishesGrid');
+  if (!grid) return;
+  grid.innerHTML = '';
+  const userWishes = loadUserWishes();
+  const all = [...SEED_WISHES, ...userWishes];
+  all.forEach((wish, i) => {
+    const card = buildWishCard(wish, i * 80);
+    grid.appendChild(card);
+    revealObserver.observe(card);
+  });
+}
+
+renderWishes();
+
+/* ── Language switch: re-render cards with correct lang ── */
+const _origSetLang = setLanguage;
+window.setLanguage = function (lang) {
+  _origSetLang(lang);
+  /* Cal button */
+  const calText = document.getElementById('calBtnText');
+  if (calText) calText.textContent = lang === 'uz' ? 'Kalendarga qo\u2018shish' : 'Add to Calendar';
+  /* Wish button */
+  const wishBtn = document.getElementById('wishBtnText');
+  if (wishBtn) wishBtn.textContent = lang === 'uz' ? 'Tilak qoldiring' : 'Leave Your Blessing';
+  /* Section titles */
+  const wt = document.getElementById('wishes-title');
+  const ws = document.getElementById('wishes-sub');
+  const wm = document.getElementById('wishModalTitle');
+  const wms = document.getElementById('wishModalSub');
+  if (lang === 'uz') {
+    if (wt) wt.innerHTML = 'Tabriklar va <em>Tilaklar</em>';
+    if (ws) ws.textContent = 'Yaqinlarimizning samimiy duo\'lari';
+    if (wm) wm.textContent = 'Tilak qoldiring';
+    if (wms) wms.textContent = 'Duoingiz eng katta sovg\'a';
+  } else {
+    if (wt) wt.innerHTML = 'Blessings &amp; <em>Wishes</em>';
+    if (ws) ws.textContent = "Heartfelt du'as from those we love most";
+    if (wm) wm.textContent = 'Leave a Blessing';
+    if (wms) wms.textContent = "Your du'a is the greatest gift";
+  }
+  /* Re-render cards for new lang */
+  renderWishes();
+};
+
+/* ── Wish submission modal ── */
+const wishModal = document.getElementById('wishModal');
+const openWishModal = document.getElementById('openWishModal');
+const wishModalClose = document.getElementById('wishModalClose');
+const wishForm = document.getElementById('wishForm');
+const wishMessage = document.getElementById('wish-message');
+const wishCharCount = document.getElementById('wishCharCount');
+
+function openWishDialog() {
+  wishModal.classList.add('open');
+  document.getElementById('wish-name').focus();
+  if (navigator.vibrate) navigator.vibrate(15);
+}
+
+openWishModal.addEventListener('click', openWishDialog);
+wishModalClose.addEventListener('click', () => wishModal.classList.remove('open'));
+wishModal.addEventListener('click', e => { if (e.target === wishModal) wishModal.classList.remove('open'); });
+
+wishMessage.addEventListener('input', () => {
+  wishCharCount.textContent = wishMessage.value.length + ' / 220';
 });
-document.getElementById('lbClose').addEventListener('click', () => lightbox.classList.remove('open'));
-lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.classList.remove('open'); });
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape') lightbox.classList.remove('open'); });
+
+wishForm.addEventListener('submit', e => {
+  e.preventDefault();
+  const nameVal = document.getElementById('wish-name').value.trim();
+  const relVal = document.getElementById('wish-relation').value.trim();
+  const msgVal = wishMessage.value.trim();
+  if (!nameVal || !msgVal) return;
+
+  const btn = document.getElementById('wishSubmitBtn');
+  btn.disabled = true;
+  btn.textContent = currentLang === 'uz' ? 'Yuborilmoqda…' : 'Sending…';
+
+  setTimeout(() => {
+    const now = new Date();
+    const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const newWish = {
+      name: nameVal,
+      relation: relVal || (currentLang === 'uz' ? 'Mehmon' : 'Guest'),
+      text: msgVal,
+      emoji: ['🌸', '💛', '✨', '🤍', '🌿', '💫', '⭐', '🕌'][Math.floor(Math.random() * 8)],
+      time: monthNames[now.getMonth()] + ' ' + now.getDate() + ', ' + now.getFullYear(),
+    };
+
+    const userWishes = loadUserWishes();
+    userWishes.push(newWish);
+    saveUserWishes(userWishes);
+
+    renderWishes();
+
+    /* Scroll to new card */
+    setTimeout(() => {
+      const cards = document.querySelectorAll('.wish-card');
+      if (cards.length) {
+        const last = cards[cards.length - 1];
+        last.classList.add('new-wish');
+        last.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }, 120);
+
+    /* Reset form */
+    wishForm.reset();
+    wishCharCount.textContent = '0 / 220';
+    btn.disabled = false;
+    btn.textContent = currentLang === 'uz' ? 'Tilak yuborish 💛' : 'Send Blessing 💛';
+    wishModal.classList.remove('open');
+
+    showToast(currentLang === 'uz' ? '🤲 Tilagingiz qabul bo\'ldi!' : '🤲 Your blessing was added!');
+    setTimeout(burstPetals, 200);
+  }, 900);
+});
+
+/* Escape closes all modals */
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    wishModal.classList.remove('open');
+    wishExpand.classList.remove('open');
+  }
+});
 
 // ── 6. Rose Petal / Star Burst on RSVP Success ───────────────────
 const petalEmojis = ['🌸', '✨', '🌹', '⭐', '💫', '🌙', '🕌', '🤍', '💛', '🌿'];
@@ -579,14 +773,14 @@ document.querySelectorAll('.event-card').forEach(card => {
 // ── 8. Add to Calendar (ICS Download) ───────────────────────────
 function buildICS() {
   return [
-    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Bright & Muhibba Wedding//EN',
+    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Ravshan & Xadichaoy Wedding//EN',
     'BEGIN:VEVENT',
-    'UID:bright-muhibba-2026@wedding',
-    'DTSTART:20260810T100000Z',
-    'DTEND:20260810T170000Z',
-    'SUMMARY:Bright & Muhibba — Nikah & Walimah',
-    'DESCRIPTION:You are invited to the Nikah and Walimah of Bright and Muhibba.',
-    'LOCATION:Al-Noor Grand Mosque',
+    'UID:ravshan-xadichaoy-2026@wedding',
+    'DTSTART:20260826T090000Z',
+    'DTEND:20260826T170000Z',
+    'SUMMARY:Ravshan & Xadichaoy — Nikah & Walimah',
+    'DESCRIPTION:You are invited to the Nikah and Walimah of Ravshan and Xadichaoy.',
+    'LOCATION:Uzun Jome Mosque',
     'END:VEVENT',
     'END:VCALENDAR'
   ].join('\r\n');
@@ -616,34 +810,13 @@ document.querySelector('#events .container').appendChild(calWrap);
 calBtn.addEventListener('click', () => {
   const blob = new Blob([buildICS()], { type: 'text/calendar;charset=utf-8' });
   const a = Object.assign(document.createElement('a'), {
-    href: URL.createObjectURL(blob), download: 'bright-muhibba-wedding.ics'
+    href: URL.createObjectURL(blob), download: 'ravshan-xadichaoy-wedding.ics'
   });
   a.click();
   showToast(currentLang === 'uz' ? '🗓 Kalendar yuklab olindi!' : '🗓 Calendar event downloaded!');
 });
 
-// Update cal button text on language switch (patch into setLanguage)
-const _origSetLang = setLanguage;
-window.setLanguage = function (lang) {
-  _origSetLang(lang);
-  const calText = document.getElementById('calBtnText');
-  if (calText) calText.textContent = lang === 'uz' ? "Kalendarga qo\u2018shish" : 'Add to Calendar';
-  // Also update lightbox if open
-  const openLb = document.querySelector('.lightbox.open');
-  if (openLb) {
-    const idx = [...document.querySelectorAll('.gallery-item')].findIndex(
-      el => el === document._lastGalleryItem
-    );
-    if (idx >= 0) {
-      document.getElementById('lbTitle').textContent = galleryMeta[idx][lang] || galleryMeta[idx].en;
-      document.getElementById('lbDesc').textContent = (galleryMeta[idx].desc[lang] || galleryMeta[idx].desc.en);
-    }
-  }
-};
-// Track last opened gallery item
-document.querySelectorAll('.gallery-item').forEach((item) => {
-  item.addEventListener('click', () => { document._lastGalleryItem = item; });
-});
+
 // ── 9. Background Music ──────────────────────────────────────────
 const bgMusic = document.getElementById('bg-music');
 const musicToggle = document.getElementById('music-toggle');
@@ -707,7 +880,7 @@ envSealBtn.addEventListener('click', () => {
 //  MOBILE-FIRST TOUCH INTERACTIONS
 // ════════════════════════════════════════════════════════════════
 
-const heartEmojis2 = ['💛','❤️','🤍','💫','✨','🌙','🤲','🌸','🕌','⭐'];
+const heartEmojis2 = ['💛', '❤️', '🤍', '💫', '✨', '🌙', '🤲', '🌸', '🕌', '⭐'];
 
 function spawnHearts(x, y, count) {
   count = count || 6;
@@ -742,21 +915,21 @@ if (window.DeviceOrientationEvent) {
   window.addEventListener('deviceorientation', (e) => {
     if (!nameLeft || !nameRight || !bismWrap) return;
     const gamma = Math.max(-25, Math.min(25, e.gamma || 0));
-    const beta  = Math.max(-10, Math.min(30, (e.beta || 15) - 15));
+    const beta = Math.max(-10, Math.min(30, (e.beta || 15) - 15));
     const dx = gamma / 25, dy = beta / 20;
-    nameLeft.style.transform  = 'translateX(' + (-dx * 10) + 'px) translateY(' + (dy * 5) + 'px)';
+    nameLeft.style.transform = 'translateX(' + (-dx * 10) + 'px) translateY(' + (dy * 5) + 'px)';
     nameRight.style.transform = 'translateX(' + (dx * 10) + 'px) translateY(' + (dy * 5) + 'px)';
-    bismWrap.style.transform  = 'translateY(' + (dy * -7) + 'px)';
+    bismWrap.style.transform = 'translateY(' + (dy * -7) + 'px)';
     if (crescentEl) crescentEl.style.transform = 'rotate(' + (dx * 12) + 'deg)';
   }, { passive: true });
 }
 
 // ── C. Long-Press Names → Blessing Modal ─────────────────────────
-const blessingModal  = document.getElementById('blessingModal');
-const blessingClose  = document.getElementById('blessingClose');
-const blessingEnEl   = document.querySelector('.blessing-en');
-const blessingUzEl   = document.querySelector('.blessing-uz');
-const namesEl        = document.querySelector('.names-container');
+const blessingModal = document.getElementById('blessingModal');
+const blessingClose = document.getElementById('blessingClose');
+const blessingEnEl = document.querySelector('.blessing-en');
+const blessingUzEl = document.querySelector('.blessing-uz');
+const namesEl = document.querySelector('.names-container');
 let lpTimer = null;
 
 function openBlessing() {
@@ -774,21 +947,21 @@ function openBlessing() {
 
 if (namesEl) {
   namesEl.addEventListener('touchstart', () => { lpTimer = setTimeout(openBlessing, 550); }, { passive: true });
-  namesEl.addEventListener('touchend',   () => clearTimeout(lpTimer), { passive: true });
-  namesEl.addEventListener('touchmove',  () => clearTimeout(lpTimer), { passive: true });
-  namesEl.addEventListener('mousedown',  () => { lpTimer = setTimeout(openBlessing, 700); });
-  namesEl.addEventListener('mouseup',    () => clearTimeout(lpTimer));
+  namesEl.addEventListener('touchend', () => clearTimeout(lpTimer), { passive: true });
+  namesEl.addEventListener('touchmove', () => clearTimeout(lpTimer), { passive: true });
+  namesEl.addEventListener('mousedown', () => { lpTimer = setTimeout(openBlessing, 700); });
+  namesEl.addEventListener('mouseup', () => clearTimeout(lpTimer));
   namesEl.addEventListener('mouseleave', () => clearTimeout(lpTimer));
 }
 if (blessingClose) blessingClose.addEventListener('click', () => blessingModal.classList.remove('open'));
 if (blessingModal) blessingModal.addEventListener('click', (e) => { if (e.target === blessingModal) blessingModal.classList.remove('open'); });
 
-// ── D. Swipe Down to Dismiss Lightbox ────────────────────────────
+// ── D. Swipe Down to Dismiss Wish Expand ─────────────────────────
 let lbTouchY = 0;
-lightbox.addEventListener('touchstart', (e) => { lbTouchY = e.touches[0].clientY; }, { passive: true });
-lightbox.addEventListener('touchend', (e) => {
+wishExpand.addEventListener('touchstart', (e) => { lbTouchY = e.touches[0].clientY; }, { passive: true });
+wishExpand.addEventListener('touchend', (e) => {
   if (e.changedTouches[0].clientY - lbTouchY > 70) {
-    lightbox.classList.remove('open');
+    wishExpand.classList.remove('open');
     if (navigator.vibrate) navigator.vibrate(18);
   }
 }, { passive: true });
@@ -804,7 +977,7 @@ function addButtonRipple(selector) {
       const rip = document.createElement('span');
       rip.className = 'touch-ripple';
       rip.style.left = (t.clientX - r.left) + 'px';
-      rip.style.top  = (t.clientY - r.top) + 'px';
+      rip.style.top = (t.clientY - r.top) + 'px';
       btn.appendChild(rip);
       setTimeout(() => rip.remove(), 700);
     }, { passive: true });
@@ -813,9 +986,10 @@ function addButtonRipple(selector) {
 addButtonRipple('.hero-cta');
 addButtonRipple('.rsvp-btn');
 addButtonRipple('.add-cal-btn');
+addButtonRipple('.wishes-add-btn');
 
 // ── F. Bottom Nav Active State ────────────────────────────────────
-const navSectionIds = ['home','story','events','gallery','rsvp'];
+const navSectionIds = ['home', 'story', 'events', 'gallery', 'rsvp'];
 const navObs = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -827,9 +1001,9 @@ const navObs = new IntersectionObserver((entries) => {
 }, { rootMargin: '-35% 0px -35% 0px', threshold: 0 });
 navSectionIds.forEach(id => { const el = document.getElementById(id); if (el) navObs.observe(el); });
 
-// ── G. Gallery Swipe Hint Auto-Hide ──────────────────────────────
+// ── G. Wishes Swipe Hint Auto-Hide ───────────────────────────────
 const swipeHint = document.getElementById('gallerySwipeHint');
-const galSection = document.querySelector('.gallery-section');
+const galSection = document.querySelector('.wishes-section');
 if (swipeHint && galSection) {
   const hintObs = new IntersectionObserver((entries) => {
     if (entries[0].isIntersecting) {

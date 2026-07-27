@@ -1,4 +1,4 @@
-# Bright & Muhibba — Wedding Invitation
+﻿# Ravshan & Xadichaoy — Wedding Invitation
 
 A premium, highly interactive, and responsive web-based digital wedding invitation built with HTML, CSS, and vanilla JavaScript.
 
